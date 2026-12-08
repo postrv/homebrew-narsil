@@ -5,21 +5,21 @@ class NarsilMcp < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/postrv/narsil-mcp/releases/download/v1.7.2/narsil-mcp-v1.7.2-macos-x86_64.tar.gz"
-      sha256 "5736177aaa6d3d5da9108978d7c6342f5b8d12c75948ddbda8a900be09a9d553"
+      url "https://github.com/postrv/narsil-mcp/releases/download/v1.8.0/narsil-mcp-v1.8.0-macos-x86_64.tar.gz"
+      sha256 "9d5aea3f943b58f673997d868df405b223b8fee651f7890378c6ab5e7e33f294"
     elsif Hardware::CPU.arm?
-      url "https://github.com/postrv/narsil-mcp/releases/download/v1.7.2/narsil-mcp-v1.7.2-macos-aarch64.tar.gz"
-      sha256 "f029c72e8e5b6225701cb3705827ae0ed2d414afb21ea670c45a17d83043d536"
+      url "https://github.com/postrv/narsil-mcp/releases/download/v1.8.0/narsil-mcp-v1.8.0-macos-aarch64.tar.gz"
+      sha256 "da1a6b55fcd3499d195dbe1578b01527dbd7a92c0b6b1515000dcd2f340fd18e"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/postrv/narsil-mcp/releases/download/v1.7.2/narsil-mcp-v1.7.2-linux-x86_64.tar.gz"
-      sha256 "f12be877f6dc9f067cd997920ba91408ef985fa94dbe7cf4c3d6b65270f591e4"
+      url "https://github.com/postrv/narsil-mcp/releases/download/v1.8.0/narsil-mcp-v1.8.0-linux-x86_64.tar.gz"
+      sha256 "e27927d0e3422a7bf5bfa33979094d5096474342d2fe6a55b29effd9e3edeb2d"
     elsif Hardware::CPU.arm?
-      url "https://github.com/postrv/narsil-mcp/releases/download/v1.7.2/narsil-mcp-v1.7.2-linux-aarch64.tar.gz"
-      sha256 "52b717dff055c6551254127344cf1dd9852cc5eff47c204dabe8d0371959580c"
+      url "https://github.com/postrv/narsil-mcp/releases/download/v1.8.0/narsil-mcp-v1.8.0-linux-aarch64.tar.gz"
+      sha256 "e6d9ec84d8778125ee786d16aef05be668863e6dbafb0794815ddf5e34a70061"
     end
   end
 
